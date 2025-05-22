@@ -97,6 +97,10 @@ const tic_tac_toe = {
     },
 
     draw() {
-        this.container_element.innerHTML = this.board.map((element, index) => `<div onclick="tic_tac_toe.make_play('${index}')"> ${element} </div>`).reduce((content, current) => content + current);
+        this.container_element.innerHTML = this.board.map((element, index) => {
+            const cellSymbol = element ? `<span>${element}</span>` : '';
+            // The animation class will be handled by make_play before draw is called
+            return `<div onclick="tic_tac_toe.make_play('${index}')">${cellSymbol}</div>`;
+        }).reduce((content, current) => content + current);
     },
 };
