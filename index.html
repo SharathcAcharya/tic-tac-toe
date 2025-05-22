@@ -12,7 +12,13 @@
 </head>
 <body>
     
-    <div class='game'></div>
+    <div class='game'>
+        <div id="gameOverOverlay" class="game-over-overlay">
+            <div id="gameOverMessage" class="game-over-message">
+                <!-- Message content will be set by JavaScript -->
+            </div>
+        </div>
+    </div>
     <button class="btn" onclick="tic_tac_toe.restart()" title="Restart this game">Restart</button>
 
     <script src="js/tic-tac-toe.js"></script>
