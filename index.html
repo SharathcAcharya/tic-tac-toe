@@ -11,7 +11,17 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    
+
+    <div class="scoreboard">
+        <div class="score">
+            <span class="player">Player X</span>
+            <span id="scoreX">0</span>
+        </div>
+        <div class="score">
+            <span class="player">Player O</span>
+            <span id="scoreO">0</span>
+        </div>
+    </div>
     <div class='game'>
         <div id="gameOverOverlay" class="game-over-overlay">
             <div id="gameOverMessage" class="game-over-message">
@@ -19,14 +29,13 @@
             </div>
         </div>
     </div>
-    <button class="btn" onclick="tic_tac_toe.restart()" title="Restart this game">Restart</button>
+    <div class="controls">
+        <button class="btn" onclick="tic_tac_toe.restart()" title="Restart this game">Restart</button>
+        <button id="aiButton" class="btn" onclick="tic_tac_toe.toggleAI()" title="Toggle AI">Play vs AI</button>
+    </div>
 
-    <script src="js/tic-tac-toe.js"></script>
-    <script>
-        tic_tac_toe.init( document.querySelector('.game') );
-        tic_tac_toe.start();
-    </script>
-    
+    <script type="module" src="js/tic-tac-toe.js"></script>
+
      <!-- PWA Service Worker Script -->
   <script>
     if ("serviceWorker" in navigator) {

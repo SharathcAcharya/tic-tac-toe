@@ -20,6 +20,33 @@ body {
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle box shadow for depth */
 }
 
+.scoreboard {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 10px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.score {
+  text-align: center;
+}
+
+.player {
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+#scoreX, #scoreO {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #333;
+}
+
 /* CSS variables for player colors (to be used by JavaScript) */
 :root {
   --player-x-color: #008080; /* Teal for X */
